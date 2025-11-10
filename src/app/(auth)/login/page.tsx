@@ -11,22 +11,22 @@ import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 
 export default function LoginPage() {
-  const [email, setEmail] = useState('');
-  const [password, setPassword] = useState('');
+  const [email, setEmail] = useState('user@example.com');
+  const [password, setPassword] = useState('password123');
   const [role, setRole] = useState<'user' | 'admin'>('user');
   const { login, user, loading } = useAuth();
   const router = useRouter();
 
-  useEffect(() => {
-    // Pre-fill for convenience when role changes, but allow user to edit.
-    if (role === 'user') {
+  const handleRoleChange = (newRole: 'user' | 'admin') => {
+    setRole(newRole);
+    if (newRole === 'user') {
         setEmail('user@example.com');
         setPassword('password123');
-    } else if (role === 'admin') {
+    } else if (newRole === 'admin') {
         setEmail('admin@example.com');
         setPassword('password123');
     }
-}, [role]);
+  };
 
 
   useEffect(() => {
@@ -47,12 +47,12 @@ export default function LoginPage() {
     return <div className="flex h-screen items-center justify-center">Loading...</div>;
   }
   
-  const LoginForm = ({ roleType }: { roleType: 'user' | 'admin' }) => (
+  const LoginForm = () => (
     <CardContent className="space-y-4">
       <div className="space-y-2">
-        <Label htmlFor={`${roleType}-email`}>Email</Label>
+        <Label htmlFor={`${role}-email`}>Email</Label>
         <Input 
-          id={`${roleType}-email`} 
+          id={`${role}-email`} 
           type="email" 
           placeholder="user@example.com" 
           value={email}
@@ -60,9 +60,9 @@ export default function LoginPage() {
           required />
       </div>
       <div className="space-y-2">
-        <Label htmlFor={`${roleType}-password`}>Password</Label>
+        <Label htmlFor={`${role}-password`}>Password</Label>
         <Input 
-          id={`${roleType}-password`} 
+          id={`${role}-password`} 
           type="password"
           value={password}
           onChange={(e) => setPassword(e.target.value)}
@@ -73,7 +73,7 @@ export default function LoginPage() {
   );
 
   return (
-    <Tabs defaultValue="user" className="w-full max-w-md" onValueChange={(value) => setRole(value as 'user' | 'admin')}>
+    <Tabs defaultValue="user" className="w-full max-w-md" onValueChange={(value) => handleRoleChange(value as 'user' | 'admin')}>
       <TabsList className="grid w-full grid-cols-2">
         <TabsTrigger value="user">Student / Staff</TabsTrigger>
         <TabsTrigger value="admin">Administrator</TabsTrigger>
@@ -85,7 +85,7 @@ export default function LoginPage() {
               <CardTitle>Welcome Back!</CardTitle>
               <CardDescription>Sign in to your student or staff account to place an order.</CardDescription>
             </CardHeader>
-            <LoginForm roleType="user" />
+            <LoginForm />
             <CardFooter className="flex-col items-stretch gap-4">
               <Button type="submit" className="w-full">Sign In</Button>
               <div className="text-center text-sm text-muted-foreground">
@@ -100,7 +100,7 @@ export default function LoginPage() {
               <CardTitle>Admin Access</CardTitle>
               <CardDescription>Sign in to manage the canteen system.</CardDescription>
             </CardHeader>
-            <LoginForm roleType="admin" />
+            <LoginForm />
             <CardFooter>
               <Button type="submit" className="w-full">Sign In as Admin</Button>
             </CardFooter>
