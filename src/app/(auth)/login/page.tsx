@@ -18,6 +18,16 @@ export default function LoginPage() {
   const router = useRouter();
 
   useEffect(() => {
+    if(role === 'user') {
+        setEmail('user@example.com');
+        setPassword('password123');
+    } else {
+        setEmail('admin@example.com');
+        setPassword('password123');
+    }
+  }, [role]);
+
+  useEffect(() => {
     if (!loading && user) {
       router.replace('/dashboard');
     }
@@ -44,7 +54,7 @@ export default function LoginPage() {
           id={`${roleType}-email`} 
           type="email" 
           placeholder="user@example.com" 
-          defaultValue={roleType === 'user' ? 'user@example.com' : 'admin@example.com'}
+          value={email}
           onChange={(e) => setEmail(e.target.value)}
           required />
       </div>
@@ -53,7 +63,7 @@ export default function LoginPage() {
         <Input 
           id={`${roleType}-password`} 
           type="password"
-          defaultValue="password123"
+          value={password}
           onChange={(e) => setPassword(e.target.value)}
           required 
         />
@@ -72,7 +82,7 @@ export default function LoginPage() {
           <Card>
             <CardHeader>
               <CardTitle>Welcome Back!</CardTitle>
-              <CardDescription>Sign in to your student or staff account to place an order.</CardDescription>/">
+              <CardDescription>Sign in to your student or staff account to place an order.</CardDescription>
             </CardHeader>
             <LoginForm roleType="user" />
             <CardFooter className="flex-col items-stretch gap-4">
