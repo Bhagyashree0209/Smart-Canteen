@@ -1,3 +1,82 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "qr-code",
+      "description": "Demo QR code for UPI payment",
+      "imageUrl": "https://images.unsplash.com/photo-1571867424488-4565932edb41?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxxciUyMGNvZGV8ZW58MHx8fHwxNzYyNzczMTQ3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "qr code"
+    },
+    {
+      "id": "breakfast-1",
+      "description": "Pancakes with syrup",
+      "imageUrl": "https://images.unsplash.com/photo-1610898763980-367f03bd7edc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGFuY2FrZXMlMjBicmVha2Zhc3R8ZW58MHx8fHwxNzYyNzIwMTAxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pancakes breakfast"
+    },
+    {
+      "id": "breakfast-2",
+      "description": "Idli Sambar",
+      "imageUrl": "https://images.unsplash.com/photo-1586981114766-708f09a71e20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxpZGxpJTIwc2FtYmFyfGVufDB8fHx8MTc2MjY2ODk5Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "idli sambar"
+    },
+    {
+      "id": "lunch-1",
+      "description": "Vegetable Biryani",
+      "imageUrl": "https://images.unsplash.com/photo-1697155406055-2db32d47ca07?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxiaXJ5YW5pJTIwcmljZXxlbnwwfHx8fDE3NjI3MDM4MDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "biryani rice"
+    },
+    {
+      "id": "lunch-2",
+      "description": "Paneer Butter Masala with Naan",
+      "imageUrl": "https://images.unsplash.com/photo-1657186618738-9dfbcee196b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwYW5lZXIlMjBjdXJyeXxlbnwwfHx8fDE3NjI2OTY0NzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "paneer curry"
+    },
+    {
+      "id": "snacks-1",
+      "description": "Samosa with chutney",
+      "imageUrl": "https://images.unsplash.com/photo-1589786742305-f24d19eedbe5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzYW1vc2ElMjBzbmFja3xlbnwwfHx8fDE3NjI3ODU2ODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "samosa snack"
+    },
+    {
+      "id": "snacks-2",
+      "description": "French Fries",
+      "imageUrl": "https://images.unsplash.com/photo-1598998834333-c0b91bc9b2a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmcmVuY2glMjBmcmllc3xlbnwwfHx8fDE3NjI2Nzg2NzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "french fries"
+    },
+    {
+      "id": "drinks-1",
+      "description": "Fresh Lime Soda",
+      "imageUrl": "https://images.unsplash.com/photo-1629380072258-3d0d04a6f65a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsZW1vbmFkZSUyMGRyaW5rfGVufDB8fHx8MTc2Mjc2Mjk0M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lemonade drink"
+    },
+    {
+      "id": "drinks-2",
+      "description": "Masala Chai",
+      "imageUrl": "https://images.unsplash.com/photo-1734457558870-d25e29b103a8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx0ZWElMjBjaGFpfGVufDB8fHx8MTc2Mjc4NTY4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tea chai"
+    },
+    {
+      "id": "desserts-1",
+      "description": "Gulab Jamun",
+      "imageUrl": "https://images.unsplash.com/photo-1710106519622-8c49d0bcff2f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzd2VldCUyMGRlc3NlcnR8ZW58MHx8fHwxNzYyNjc3Nzc4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sweet dessert"
+    },
+    {
+      "id": "desserts-2",
+      "description": "Chocolate Brownie",
+      "imageUrl": "https://images.unsplash.com/photo-1628655387061-f0ca64abd277?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YnJvd25pZSUyMGNob2NvbGF0ZXxlbnwwfHx8fDE3NjI3NDU1NTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "brownie chocolate"
+    },
+    {
+      "id": "user-avatar-1",
+      "description": "User Avatar 1",
+      "imageUrl": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjI3MTQ3MjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "admin-avatar",
+      "description": "Admin Avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1600180758890-6b94519a8ba6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjI3MTQ3MjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    }
+  ]
 }
