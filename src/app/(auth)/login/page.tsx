@@ -18,23 +18,24 @@ export default function LoginPage() {
   const router = useRouter();
 
   useEffect(() => {
-    if(role === 'user') {
+    // Pre-fill for convenience when role changes, but allow user to edit.
+    if (role === 'user') {
         setEmail('user@example.com');
         setPassword('password123');
-    } else {
+    } else if (role === 'admin') {
         setEmail('admin@example.com');
         setPassword('password123');
     }
-  }, [role]);
+}, [role]);
+
 
   useEffect(() => {
     if (!loading && user) {
-      router.replace('/dashboard');
+      router.replace(user.role === 'admin' ? '/admin/dashboard' : '/dashboard');
     }
   }, [user, loading, router]);
 
   const handleLogin = () => {
-    // Basic validation
     if (email && password) {
       login(email, role);
     } else {
@@ -42,7 +43,7 @@ export default function LoginPage() {
     }
   };
 
-  if (loading || user) {
+  if (loading) {
     return <div className="flex h-screen items-center justify-center">Loading...</div>;
   }
   
