@@ -34,7 +34,7 @@ export default function Home() {
         >
           <path d="M21 12a9 9 0 1 1-6.219-8.56" />
         </svg>
-        <p className="text-muted-foreground">Loading CanteenConnect...</p>
+        <p className="text-muted-foreground">Loading Smart Canteen...</p>
       </div>
     </div>
   );

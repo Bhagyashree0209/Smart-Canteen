@@ -46,7 +46,7 @@ export default function SignupPage() {
             <form onSubmit={handleSignup}>
                 <CardHeader>
                     <CardTitle>Create an Account</CardTitle>
-                    <CardDescription>Enter your details to get started with CanteenConnect.</CardDescription>
+                    <CardDescription>Enter your details to get started with Smart Canteen.</CardDescription>
                 </CardHeader>
                 <CardContent className="space-y-4">
                     <div className="space-y-2">

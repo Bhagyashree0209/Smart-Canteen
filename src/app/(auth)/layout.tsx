@@ -6,7 +6,7 @@ export default function AuthLayout({ children }: { children: React.ReactNode }) 
        <div className="flex items-center gap-2 mb-8">
           <Logo className="h-8 w-8 text-primary" />
           <h1 className="text-2xl font-headline font-bold text-primary">
-            CanteenConnect
+            Smart Canteen
           </h1>
         </div>
       {children}

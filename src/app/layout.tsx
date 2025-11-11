@@ -6,7 +6,7 @@ import { AuthProvider } from '@/context/auth-context';
 import { CartProvider } from '@/context/cart-context';
 
 export const metadata: Metadata = {
-  title: 'CanteenConnect',
+  title: 'Smart Canteen',
   description: 'A smart canteen ordering system.',
 };
 
