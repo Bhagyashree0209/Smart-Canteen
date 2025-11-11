@@ -9,73 +9,73 @@
     {
       "id": "breakfast-1",
       "description": "Pancakes with syrup",
-      "imageUrl": "https://images.unsplash.com/photo-1528207776546-365bb710ee93?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwYW5jYWtlcyUyMGZydWl0fGVufDB8fHx8MTc2Mzg2MzYyOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1565288732336-b705b15584d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGFuY2FrZXMlMjBmcnVpdHxlbnwwfHx8fDE3NjI4NjAyNjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "pancakes fruit"
     },
     {
       "id": "breakfast-2",
       "description": "Idli Sambar",
-      "imageUrl": "https://images.unsplash.com/photo-1668665632149-5488a03a8027?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxpZGxpJTIwc2FtYmFyfGVufDB8fHx8MTc2Mzg2MzY4NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1668236499396-a62d2d1cb0cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxpZGxpJTIwc2FtYmFyfGVufDB8fHx8MTc2Mjg2MDI2MXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "idli sambar"
     },
     {
       "id": "lunch-1",
       "description": "Vegetable Biryani",
-      "imageUrl": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiaXJ5YW5pfGVufDB8fHx8MTc2Mzg2MzczNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1701579231305-d84d8af9a3fd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxiaXJ5YW5pJTIwcmljZXxlbnwwfHx8fDE3NjI4NDkyNDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "biryani rice"
     },
     {
       "id": "lunch-2",
       "description": "Paneer Butter Masala with Naan",
-      "imageUrl": "https://images.unsplash.com/photo-1565557623262-b27a252b5189?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjdXJyeSUyMG5hYW58ZW58MHx8fHwxNzYzODYzNzg0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1683533746199-9e3920bf3eab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjdXJyeSUyMG5hYW58ZW58MHx8fHwxNzYyODYwMjYyfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "curry naan"
     },
     {
       "id": "snacks-1",
       "description": "Samosa with chutney",
-      "imageUrl": "https://images.unsplash.com/photo-1601050690597-096b523b0367?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzYW1vc2F8ZW58MHx8fHwxNzYzODYzODMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1601050690294-397f3c324515?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzYW1vc2ElMjBmb29kfGVufDB8fHx8MTc2Mjc4MzM0N3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "samosa food"
     },
     {
       "id": "snacks-2",
       "description": "French Fries",
-      "imageUrl": "https://images.unsplash.com/photo-1630431342223-535113c3162b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmcmVuY2glMjBmcmllc3xlbnwwfHx8fDE3NjM4NjM4NjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmcmVuY2glMjBmcmllc3xlbnwwfHx8fDE3NjI4MDA0NzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "french fries"
     },
     {
       "id": "drinks-1",
       "description": "Fresh Lime Soda",
-      "imageUrl": "https://images.unsplash.com/photo-1595029314059-0b83335357a7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxsZW1vbmFkZSUyMGRyaW5rfGVufDB8fHx8MTc2Mjc2Mjk0M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1665582313032-29058cee9c94?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxsZW1vbmFkZSUyMGRyaW5rfGVufDB8fHx8MTc2Mjg2MDI2MXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "lemonade drink"
     },
     {
       "id": "drinks-2",
       "description": "Masala Chai",
-      "imageUrl": "https://images.unsplash.com/photo-1576192534035-78345d552bfb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYXNhbGElMjBjaGFpfGVufDB8fHx8MTc2Mzg2Mzk0OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1628702774354-f09e4a167a8e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWFzYWxhJTIwY2hhaXxlbnwwfHx8fDE3NjI4NjAyNjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "masala chai"
     },
     {
       "id": "desserts-1",
       "description": "Gulab Jamun",
-      "imageUrl": "https://images.unsplash.com/photo-1613941203810-75901844b41b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxndWxhYiUyMGphbXVufGVufDB8fHx8MTc2Mzg2Mzk4Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1666190092159-3171cf0fbb12?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxndWxhYiUyMGphbXVufGVufDB8fHx8MTc2MjgzODU5M3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "gulab jamun"
     },
     {
       "id": "desserts-2",
       "description": "Chocolate Brownie",
-      "imageUrl": "https://images.unsplash.com/photo-1594019236418-4a6a5b65d6e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjaG9jb2xhdGUlMjBicm93bmllfGVufDB8fHx8MTc2Mzg2NDAyMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1461009312844-e80697a81cc7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjaG9jb2xhdGUlMjBicm93bmllfGVufDB8fHx8MTc2Mjc2MDgwNnww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "chocolate brownie"
     },
     {
       "id": "user-avatar-1",
       "description": "User Avatar 1",
-      "imageUrl": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjI3MTQ3MjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1521119989659-a83eee488004?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjI4MDgwNTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "person portrait"
     },
     {
       "id": "admin-avatar",
       "description": "Admin Avatar",
-      "imageUrl": "https://images.unsplash.com/photo-1600180758890-6b94519a8ba6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjI3MTQ3MjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1590086782792-42dd2350140d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjI4MDgwNTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "person portrait"
     }
   ]
